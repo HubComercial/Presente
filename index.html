@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Presente — uma pausa no seu dia</title>
+<meta name="description" content="Presente: reflexão diária, respiração de 1 minuto e exercícios simples para voltar ao momento. Fotografia e reflexão da @wanaderlife.">
+<meta name="theme-color" content="#123c33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta property="og:title" content="Presente — uma pausa no seu dia">
+<meta property="og:description" content="Respire. Olhe ao redor. Você está aqui. Reflexão diária e presença em 1 minuto.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hubcomercial.github.io/Presente/">
+<style>
+:root{--ink:#17352e;--muted:#687a72;--cream:#f7f2e7;--paper:#fffdf7;--teal:#17604e;--teal2:#0f3d32;--gold:#d9a441;--line:#e7ddcb;--radius:26px;--shadow:0 18px 45px rgba(18,60,51,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:radial-gradient(900px 500px at 85% -10%,#f3d9a4 0,transparent 55%),radial-gradient(800px 600px at -20% 20%,#cfe4d5 0,transparent 55%),var(--cream);min-height:100vh}
+button,input,textarea{font:inherit}button{cursor:pointer}
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:16px 20px;background:rgba(247,242,231,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,221,203,.7)}
+.burger{width:46px;height:46px;border:1px solid var(--line);border-radius:15px;background:var(--paper);display:grid;place-items:center;box-shadow:0 6px 18px rgba(18,60,51,.08)}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative}.burger span:before,.burger span:after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);border-radius:2px}.burger span:before{top:-7px}.burger span:after{top:7px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:28px;letter-spacing:.2px}.brand small{display:block;font-family:Inter,system-ui,sans-serif;font-size:12px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-top:1px}
+.streak{margin-left:auto;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:700;font-size:14px;box-shadow:0 6px 18px rgba(18,60,51,.07)}
+.drawer{position:fixed;inset:0;z-index:50;pointer-events:none}.scrim{position:absolute;inset:0;background:rgba(15,45,38,.45);opacity:0;transition:.25s}.panel{position:absolute;top:0;left:0;height:100%;width:min(330px,88vw);background:linear-gradient(180deg,#fffdf7,#f4ecd9);transform:translateX(-105%);transition:.3s;padding:26px 20px;box-shadow:20px 0 50px rgba(0,0,0,.18);overflow:auto}
+.drawer.open{pointer-events:auto}.drawer.open .scrim{opacity:1}.drawer.open .panel{transform:none}
+.panel h2{font-family:Georgia,serif;font-size:30px;margin:4px 0 4px}.panel p{color:var(--muted);margin:0 0 22px;line-height:1.5}
+.nav{display:grid;gap:9px}.nav button{display:flex;align-items:center;gap:13px;width:100%;text-align:left;border:1px solid transparent;background:rgba(255,255,255,.65);padding:15px 16px;border-radius:17px;color:var(--ink);font-weight:650;font-size:16px}.nav button:active,.nav button:hover{background:#e9f0e4;border-color:#d8e2cf}.ico{width:34px;height:34px;border-radius:11px;background:#e3eee0;display:grid;place-items:center;font-size:18px;flex:0 0 auto}
+.version{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+main{max-width:760px;margin:0 auto;padding:24px 18px 90px}.screen{display:none;animation:fade .35s ease}.screen.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--teal);margin:8px 2px 10px}
+h1{font-family:Georgia,serif;font-size:clamp(36px,8vw,56px);line-height:1.04;margin:0 0 12px;font-weight:600}.lead{color:#4d6258;font-size:18px;line-height:1.6;margin:0 0 24px}
+.hero{position:relative;overflow:hidden;border-radius:34px;min-height:430px;color:white;box-shadow:var(--shadow);display:flex;align-items:flex-end;padding:30px;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:var(--scene,linear-gradient(160deg,#f6c177,#2a7a63 55%,#123c33));transition:background .6s}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(500px 260px at 80% 12%,rgba(255,235,180,.75),transparent 60%),linear-gradient(180deg,transparent 25%,rgba(7,35,29,.78));}
+.sun{position:absolute;right:42px;top:42px;width:86px;height:86px;border-radius:50%;background:radial-gradient(circle,#fff8dc,#ffd98a 60%,rgba(255,217,138,0) 72%);filter:blur(.2px)}
+.hills{position:absolute;left:-10%;right:-10%;bottom:-70px;height:230px;background:radial-gradient(60% 100% at 20% 100%,rgba(18,70,55,.9) 60%,transparent 61%),radial-gradient(65% 100% at 82% 100%,rgba(10,48,39,.95) 62%,transparent 63%);opacity:.9}
+.hero .date{font-size:13px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;opacity:.92}
+.hero blockquote{font-family:Georgia,serif;font-size:clamp(30px,7vw,44px);line-height:1.16;margin:12px 0}.hero .reflect{font-size:17px;line-height:1.65;opacity:.95;max-width:560px}.hero .question{margin-top:16px;font-weight:750}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:18px}.btn{border:0;border-radius:19px;padding:17px 18px;font-weight:800;font-size:16px;transition:.2s}.btn:active{transform:scale(.98)}
+.primary{background:linear-gradient(135deg,var(--teal),var(--teal2));color:white;box-shadow:0 14px 30px rgba(18,60,51,.25)}.gold{background:linear-gradient(135deg,#e7b85c,#c98d2c);color:#2c210c}.soft{background:var(--paper);color:var(--ink);border:1px solid var(--line)}.wide{grid-column:1/-1}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.card{background:rgba(255,253,247,.92);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 10px 28px rgba(18,60,51,.08)}.card .big{font-size:30px}.card h3{margin:10px 0 6px;font-size:19px}.card p{margin:0;color:var(--muted);line-height:1.55}.card button{margin-top:16px;width:100%}
+.note{margin-top:20px;color:var(--muted);line-height:1.6;text-align:center;font-size:14px}
+.breath-wrap{text-align:center;padding:20px 0}.orb-zone{height:340px;display:grid;place-items:center;position:relative}
+.orb{width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6d8,#9fd0b4 42%,#17604e 78%);box-shadow:0 0 0 28px rgba(23,96,78,.08),0 0 90px rgba(217,164,65,.45);transform:scale(.72);transition:transform 4s cubic-bezier(.4,0,.2,1)}
+.orb.in{transform:scale(1.18)}.orb.hold{transform:scale(1.18);transition-duration:2s}.orb.out{transform:scale(.72);transition-duration:6s}
+.breath-word{font-family:Georgia,serif;font-size:40px;margin:6px}.breath-count{color:var(--muted);font-size:17px}.progress{height:9px;background:#e8dfcd;border-radius:99px;overflow:hidden;margin:24px 0}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--teal));border-radius:99px;transition:width .5s linear}
+.step{display:none}.step.active{display:block}.dots{display:flex;gap:8px;justify-content:center;margin:18px}.dots i{width:10px;height:10px;border-radius:50%;background:#d8cdb4}.dots i.on{background:var(--teal);transform:scale(1.25)}
+.sense-icon{font-size:64px;text-align:center;margin:24px}.tap-row{display:flex;gap:12px;justify-content:center;margin:22px}.tap{width:64px;height:64px;border-radius:50%;border:2px solid #cfdcc9;background:white;font-size:24px;font-weight:800;color:var(--teal)}.tap.done{background:var(--teal);color:white;border-color:var(--teal)}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line);background:white;border-radius:18px;padding:17px;font-size:17px;color:var(--ink);outline:none}textarea:focus,input:focus{border-color:var(--teal);box-shadow:0 0 0 4px rgba(23,96,78,.12)}
+.history{display:grid;gap:11px;margin-top:18px}.item{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:15px}.item div{flex:1}.item small{color:var(--muted)}.item p{margin:3px 0 0;line-height:1.5}.del{border:0;background:#f4e7e2;color:#8a3b2a;border-radius:11px;padding:8px 11px;font-weight:800}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:18px 0}.choice{border:1.5px solid var(--line);background:white;border-radius:18px;padding:18px 8px;font-weight:850}.choice.sel{border-color:var(--teal);background:#e7f0e5;color:var(--teal2)}
+.timer{font-family:Georgia,serif;font-size:64px;text-align:center;margin:22px}.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px 10px;text-align:center}.stat b{font-family:Georgia,serif;font-size:36px;display:block}.stat span{color:var(--muted);font-size:13px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);z-index:80;background:#123c33;color:white;padding:15px 20px;border-radius:999px;font-weight:750;box-shadow:0 16px 40px rgba(0,0,0,.25);transition:.35s;max-width:92vw;text-align:center}.toast.show{transform:translate(-50%,0)}
+footer{text-align:center;color:var(--muted);padding:10px 20px 36px;line-height:1.6}footer a{color:var(--teal);font-weight:750;text-decoration:none}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.hero{min-height:470px;padding:24px}.stats{grid-template-columns:1fr 1fr 1fr}.stat b{font-size:29px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="burger" id="openMenu" aria-label="Abrir menu"><span></span></button>
+  <div class="brand">Presente<small>Uma pausa no seu dia</small></div>
+  <div class="streak" id="streakBadge">🌿 0 dias</div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" id="scrim"></div>
+  <aside class="panel">
+    <h2>Presente</h2><p>Respire. Olhe ao redor.<br>Você está aqui.</p>
+    <nav class="nav">
+      <button data-go="home"><span class="ico">🌿</span>Início</button>
+      <button data-go="breath"><span class="ico">🫧</span>Respirar 1 minuto</button>
+      <button data-go="senses"><span class="ico">👣</span>Voltar ao presente</button>
+      <button data-go="gratitude"><span class="ico">🌙</span>Gratidão da noite</button>
+      <button data-go="bell"><span class="ico">🔔</span>Sino de presença</button>
+      <button data-go="path"><span class="ico">✨</span>O meu caminho</button>
+      <button data-go="about"><span class="ico">📸</span>Sobre e Premium</button>
+      <button id="installBtn"><span class="ico">📲</span>Instalar no telemóvel</button>
+    </nav>
+    <div class="version">Versão 1.0 · @wanaderlife</div>
+  </aside>
+</div>
+
+<main>
+<section class="screen active" id="home">
+  <p class="eyebrow" id="todayLabel">Hoje</p>
+  <h1>Volte para<br>este momento.</h1>
+  <p class="lead">Um minuto de cada vez, a mente fica mais leve, relaxada e atenta à leveza de estar vivo.</p>
+  <article class="hero" id="hero">
+    <div class="sun"></div><div class="hills"></div>
+    <div>
+      <div class="date">Reflexão do dia</div>
+      <blockquote id="quote"></blockquote>
+      <div class="reflect" id="reflect"></div>
+      <div class="question" id="question"></div>
+    </div>
+  </article>
+  <div class="actions">
+    <button class="btn primary" data-go="breath">🫧 Respirar 1 minuto</button>
+    <button class="btn gold" data-go="senses">👣 Voltar ao presente</button>
+    <button class="btn soft" id="shareBtn">Partilhar reflexão</button>
+    <button class="btn soft" id="doneReflection">✓ Estou presente</button>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="big">🔔</div><h3>Sino de presença</h3><p>Um toque suave para lembrar você de voltar ao agora.</p><button class="btn soft" data-go="bell">Ligar o sino</button></div>
+    <div class="card"><div class="big">🌙</div><h3>Gratidão da noite</h3><p>Uma linha só: o que foi leve no seu dia?</p><button class="btn soft" data-go="gratitude">Escrever agora</button></div>
+  </div>
+  <p class="note">Sem feed. Sem pressa. Sem ruído.<br>Só você, a respiração e este momento.</p>
+</section>
+
+<section class="screen" id="breath">
+  <p class="eyebrow">Respiração</p><h1>Um minuto<br>para respirar.</h1>
+  <p class="lead">Siga o círculo. Inspire pelo nariz, solte o ar devagar pela boca.</p>
+  <div class="breath-wrap">
+    <div class="orb-zone"><div class="orb" id="orb"></div></div>
+    <div class="breath-word" id="breathWord">Pronto?</div>
+    <div class="breath-count" id="breathCount">5 respirações calmas · cerca de 1 minuto</div>
+    <div class="progress"><i id="breathBar"></i></div>
+    <div class="actions">
+      <button class="btn primary wide" id="breathStart">Começar</button>
+      <button class="btn soft wide" id="breathStop" hidden>Parar</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="senses">
+  <p class="eyebrow">Âncora dos sentidos</p><h1>Volte ao<br>presente.</h1>
+  <p class="lead">Três passos simples para a mente pousar no corpo e no lugar onde você está.</p>
+  <div class="dots"><i class="on"></i><i></i><i></i></div>
+  <div class="card">
+    <div class="step active">
+      <div class="sense-icon">👂</div><h3 style="text-align:center;font-size:24px">Ouça 3 sons</h3>
+      <p style="text-align:center">Feche os olhos por um instante. Toque em cada número quando ouvir um som diferente.</p>
+      <div class="tap-row"><button class="tap">1</button><button class="tap">2</button><button class="tap">3</button></div>
+    </div>
+    <div class="step">
+      <div class="sense-icon">👣</div><h3 style="text-align:center;font-size:24px">Sinta os pés no chão</h3>
+      <p style="text-align:center">Note o peso do corpo, o contacto com o chão e a temperatura. Respire uma vez, devagar.</p>
+      <div class="actions"><button class="btn primary wide" id="feetDone">Senti. Continuar</button></div>
+    </div>
+    <div class="step">
+      <div class="sense-icon">🎨</div><h3 style="text-align:center;font-size:24px">Encontre uma cor</h3>
+      <p style="text-align:center">Olhe ao redor e escolha uma cor. Fique nela por alguns segundos, sem julgar nada.</p>
+      <div class="actions"><button class="btn primary wide" id="colorDone">Encontrei. Estou aqui</button></div>
+    </div>
+  </div>
+  <p class="note" id="senseMsg"></p>
+</section>
+
+<section class="screen" id="gratitude">
+  <p class="eyebrow">Gratidão da noite</p><h1>O que foi leve<br>hoje?</h1>
+  <p class="lead">Uma linha só. Pequena, verdadeira, sua. Fica guardada neste telemóvel.</p>
+  <div class="card">
+    <textarea id="gratInput" rows="3" maxlength="180" placeholder="Hoje foi leve quando..."></textarea>
+    <div class="actions"><button class="btn primary wide" id="gratSave">Guardar gratidão</button></div>
+  </div>
+  <div class="history" id="gratHistory"></div>
+</section>
+
+<section class="screen" id="bell">
+  <p class="eyebrow">Sino de presença</p><h1>Um toque<br>para voltar.</h1>
+  <p class="lead">Escolha de quanto em quanto tempo quer ouvir o sino suave. Ele toca enquanto a app estiver aberta.</p>
+  <div class="card">
+    <div class="choices">
+      <button class="choice" data-min="15">15 min</button>
+      <button class="choice sel" data-min="30">30 min</button>
+      <button class="choice" data-min="60">60 min</button>
+    </div>
+    <div class="timer" id="bellTimer">30:00</div>
+    <div class="actions">
+      <button class="btn primary" id="bellStart">Ligar o sino</button>
+      <button class="btn soft" id="bellTest">Ouvir agora</button>
+      <button class="btn soft wide" id="bellStop" hidden>Desligar</button>
+    </div>
+    <p class="note">Quando tocar: pare, respire uma vez e olhe ao redor.</p>
+  </div>
+</section>
+
+<section class="screen" id="path">
+  <p class="eyebrow">O meu caminho</p><h1>Um momento<br>de cada vez.</h1>
+  <p class="lead">Cada respiração, cada pausa e cada gratidão contam.</p>
+  <div class="stats">
+    <div class="stat"><b id="statStreak">0</b><span>dias seguidos</span></div>
+    <div class="stat"><b id="statMoments">0</b><span>momentos de presença</span></div>
+    <div class="stat"><b id="statGrat">0</b><span>gratidão guardada</span></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Como funciona</h3><p>Faça pelo menos um momento por dia — respirar, voltar ao presente, tocar em “Estou presente” ou escrever a gratidão — e a sua sequência cresce.</p></div>
+</section>
+
+<section class="screen" id="about">
+  <p class="eyebrow">Sobre</p><h1>Fotografia que<br>faz pensar.</h1>
+  <p class="lead">O Presente nasceu da <b>@wanaderlife</b>: natureza, calma e reflexão. A ideia é simples — chamar você de volta ao momento, com a mente mais leve.</p>
+  <div class="card"><div class="big">✨</div><h3>Presente Premium — em breve</h3><p>Estamos a preparar toques de presença ao longo do dia, áudios de calma e temas de fotografia. Ainda não está à venda.</p></div>
+  <div class="card" style="margin-top:14px"><h3>Um cuidado honesto</h3><p>Esta app é uma pausa de bem-estar. Não substitui acompanhamento médico ou psicológico. Se estiver em sofrimento, procure ajuda profissional. Em emergência em Portugal, ligue 112.</p></div>
+  <div class="actions"><button class="btn primary wide" id="installBtn2">📲 Instalar no telemóvel</button></div>
+</section>
+</main>
+<footer>Presente · uma pausa no seu dia<br>Feito com fotografia e reflexão da <a href="https://www.instagram.com/wanaderlife" target="_blank" rel="noopener">@wanaderlife</a><br>Versão 1.0</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reflections=[
+{q:"A natureza não tem pressa, e mesmo assim tudo acontece no seu tempo.",r:"Um passo de cada vez, até os pés encontrarem o caminho.",a:"Em que passo da sua caminhada você está hoje?",g:"linear-gradient(160deg,#f6c177,#2a7a63 55%,#123c33)"},
+{q:"O céu muda todos os dias, e nunca se repete.",r:"Nem os dias bons nem os maus duram para sempre. Quando o céu estiver bonito, pare e olhe para cima.",a:"Quando foi a última vez que você parou só para olhar o céu?",g:"linear-gradient(160deg,#f9d976,#7fb3c8 52%,#274b63)"},
+{q:"A água não discute com a pedra. Contorna.",r:"Nem tudo se resolve com força. Às vezes resolve-se com paciência, sem perder a direção.",a:"Onde você precisa contornar, em vez de bater de frente?",g:"linear-gradient(160deg,#a8dadc,#2a7a8c 55%,#123c4a)"},
+{q:"Uma árvore não cresce num dia. Mas cresce todos os dias.",r:"Raízes primeiro, sombra depois. Quem quer resultados sem raízes cai na primeira tempestade.",a:"O que você está plantando hoje?",g:"linear-gradient(160deg,#d9e6a3,#4d8a52 55%,#173d27)"},
+{q:"Não precisa ver o caminho todo. Só o próximo passo.",r:"A vida raramente mostra o destino inteiro. Mostra o suficiente para continuar — e isso basta.",a:"Qual é o seu próximo passo?",g:"linear-gradient(160deg,#f2d5a0,#8a9a5b 55%,#33402a)"},
+{q:"A flor não compete com a do lado. Simplesmente floresce.",r:"Comparar-se rouba a beleza do próprio tempo. Cada um floresce na sua estação.",a:"Você está florescendo ou se comparando?",g:"linear-gradient(160deg,#f6c9d8,#b5658a 55%,#4a2b45)"},
+{q:"Nem toda chuva vem para estragar o dia. Algumas vêm para regar.",r:"Há fases difíceis que, vistas de longe, foram exatamente o que fez tudo crescer.",a:"Que chuva da sua vida regou algo bom?",g:"linear-gradient(160deg,#b8c9d9,#5b7a94 55%,#26394d)"},
+{q:"O mar ensina: nenhuma maré fica para sempre.",r:"Não se desespere na baixa, nem se acomode na alta. Aprenda a nadar nas duas.",a:"Em que maré você está hoje?",g:"linear-gradient(160deg,#ffe3a3,#3d9db5 52%,#144a63)"},
+{q:"De longe, a montanha parece impossível. De perto, é um passo de cada vez.",r:"O medo mora na distância. A coragem aparece quando a gente começa.",a:"Que montanha você está olhando de longe?",g:"linear-gradient(160deg,#e8dcc3,#7a8a99 55%,#2e3d4d)"},
+{q:"Todas as manhãs, a vida entrega uma página em branco.",r:"Ontem pode ter sido pesado, mas o sol não pergunta pelo ontem antes de nascer.",a:"O que você vai escrever na página de hoje?",g:"linear-gradient(160deg,#ffd9a0,#e8845c 52%,#5c3a5e)"},
+{q:"O pássaro não espera o vento perfeito. Abre as asas e aprende no ar.",r:"Esperar pelas condições ideais é a forma mais educada de nunca começar.",a:"O que você está adiando?",g:"linear-gradient(160deg,#cfe8f5,#6aa8c9 55%,#2b4d6b)"},
+{q:"Até a pedra mais dura muda — com tempo e água passando.",r:"Nada em nós é tão fixo que não possa ser moldado, um dia de cada vez.",a:"O que o tempo já moldou em você?",g:"linear-gradient(160deg,#e6d7c3,#9a8a76 55%,#4d4438)"},
+{q:"Respire. Olhe ao redor. Você está aqui.",r:"A mente vaga para ontem e para amanhã. O corpo, não: ele só sabe estar agora.",a:"O que você consegue ver, ouvir e sentir neste instante?",g:"linear-gradient(160deg,#f7e3b0,#5f9a7a 55%,#123c33)"},
+{q:"A leveza não é ausência de peso. É não carregar tudo sozinho.",r:"Solte os ombros. Solte a mandíbula. Solte, por um minuto, o que não é de agora.",a:"O que você pode soltar só por hoje?",g:"linear-gradient(160deg,#f9e2c0,#c98a5e 52%,#5e3d33)"}
+];
+const dayKey=(d=new Date())=>d.toISOString().slice(0,10);
+const store={get(k,f){try{return JSON.parse(localStorage.getItem("presente_"+k))??f}catch{return f}},set(k,v){localStorage.setItem("presente_"+k,JSON.stringify(v))}};
+let toastT;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),3200)}
+function moments(){return store.get("moments",[])}
+function addMoment(type){const m=moments();m.push({d:dayKey(),t:type,at:Date.now()});store.set("moments",m);renderStats()}
+function streak(){const days=new Set(moments().map(x=>x.d));let s=0,d=new Date();if(!days.has(dayKey(d)))d.setDate(d.getDate()-1);while(days.has(dayKey(d))){s++;d.setDate(d.getDate()-1)}return s}
+function renderStats(){const s=streak(),g=store.get("gratitude",[]);$("#streakBadge").textContent=`🌿 ${s} ${s===1?"dia":"dias"}`;$("#statStreak").textContent=s;$("#statMoments").textContent=moments().length;$("#statGrat").textContent=g.length}
+function go(id){$$(".screen").forEach(x=>x.classList.toggle("active",x.id===id));$("#drawer").classList.remove("open");window.scrollTo({top:0,behavior:"smooth"})}
+$$("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
+$("#openMenu").onclick=()=>$("#drawer").classList.add("open");$("#scrim").onclick=()=>$("#drawer").classList.remove("open");
+// daily reflection
+const now=new Date(), idx=Math.floor((now-new Date(now.getFullYear(),0,0))/864e5)%reflections.length, ref=reflections[idx];
+$("#todayLabel").textContent=now.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"});
+$("#quote").textContent="“"+ref.q+"”";$("#reflect").textContent=ref.r;$("#question").textContent=ref.a;$("#hero").style.setProperty("--scene",ref.g);
+$("#doneReflection").onclick=()=>{addMoment("reflexao");toast("🌿 Momento guardado. Você está presente.")};
+$("#shareBtn").onclick=async()=>{const text=`${ref.q}\n${ref.r}\n${ref.a}\n— Presente, uma pausa no seu dia`;try{if(navigator.share)await navigator.share({title:"Presente",text});else{await navigator.clipboard.writeText(text);toast("Reflexão copiada. Partilhe onde quiser 🌿")}}catch{}};
+// breathing: 5 cycles x (4 in + 2 hold + 6 out) = 60s
+let breathTimers=[],breathing=false;
+function clearBreath(){breathTimers.forEach(clearTimeout);breathTimers=[];breathing=false;$("#orb").className="orb";$("#breathBar").style.width="0";$("#breathStart").hidden=false;$("#breathStop").hidden=true}
+$("#breathStart").onclick=()=>{if(breathing)return;breathing=true;$("#breathStart").hidden=true;$("#breathStop").hidden=false;const orb=$("#orb"),word=$("#breathWord"),count=$("#breathCount"),bar=$("#breathBar");const start=Date.now();
+ const tick=setInterval(()=>{const p=Math.min(100,(Date.now()-start)/600);bar.style.width=p+"%";if(p>=100)clearInterval(tick)},250);breathTimers.push(tick);
+ for(let c=0;c<5;c++){const base=c*12000;
+  breathTimers.push(setTimeout(()=>{orb.className="orb in";word.textContent="Inspire…";count.textContent=`Respiração ${c+1} de 5`},base));
+  breathTimers.push(setTimeout(()=>{orb.className="orb hold";word.textContent="Segure"},base+4000));
+  breathTimers.push(setTimeout(()=>{orb.className="orb out";word.textContent="Solte devagar…"},base+6000));
+ }
+ breathTimers.push(setTimeout(()=>{clearBreath();word.textContent="Você está aqui 🌿";count.textContent="Um minuto de presença, feito.";addMoment("respiracao");toast("🫧 Respiração completa. Mente mais leve.")},60000));
+};
+$("#breathStop").onclick=()=>{clearBreath();$("#breathWord").textContent="Pronto?";$("#breathCount").textContent="5 respirações calmas · cerca de 1 minuto"};
+// senses
+let senseStep=0;function showStep(n){senseStep=n;$$(".step").forEach((s,i)=>s.classList.toggle("active",i===n));$$(".dots i").forEach((d,i)=>d.classList.toggle("on",i<=n))}
+$$(".tap").forEach(t=>t.onclick=()=>{t.classList.add("done");if($$(".tap.done").length===3)setTimeout(()=>showStep(1),450)});
+$("#feetDone").onclick=()=>showStep(2);
+$("#colorDone").onclick=()=>{addMoment("sentidos");$("#senseMsg").textContent="🌿 Pronto. Você voltou ao presente.";toast("👣 Você está aqui, agora.");setTimeout(()=>{$$(".tap").forEach(t=>t.classList.remove("done"));showStep(0)},900)};
+// gratitude
+function renderGrat(){const g=store.get("gratitude",[]);$("#gratHistory").innerHTML=g.length?g.slice().reverse().map((x,i)=>`<div class="item"><div><small>${new Date(x.d+"T12:00:00").toLocaleDateString("pt-BR",{day:"numeric",month:"long"})}</small><p>${x.text.replace(/[<>&"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]))}</p></div><button class="del" data-del="${g.length-1-i}">Apagar</button></div>`).join(""):`<p class="note">Ainda não há gratidão guardada. A primeira pode ser hoje 🌙</p>`;
+ $$("[data-del]").forEach(b=>b.onclick=()=>{const a=store.get("gratitude",[]);a.splice(+b.dataset.del,1);store.set("gratitude",a);renderGrat();renderStats()})}
+$("#gratSave").onclick=()=>{const v=$("#gratInput").value.trim();if(!v)return toast("Escreva uma linha pequenina 🌙");const g=store.get("gratitude",[]);g.push({d:dayKey(),text:v});store.set("gratitude",g);$("#gratInput").value="";renderGrat();addMoment("gratidao");toast("🌙 Gratidão guardada. Boa noite leve.")};
+// bell
+let bellMin=30,bellInt=null,bellLeft=1800,audioCtx=null;
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function bellSound(){try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const t=audioCtx.currentTime;[523.25,783.99,1046.5].forEach((f,i)=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=f;o.type="sine";g.gain.setValueAtTime(0,t+i*.18);g.gain.linearRampToValueAtTime(.16/(i+1),t+i*.18+.03);g.gain.exponentialRampToValueAtTime(.0001,t+i*.18+2.6);o.connect(g).connect(audioCtx.destination);o.start(t+i*.18);o.stop(t+i*.18+2.8)});if(navigator.vibrate)navigator.vibrate(120)}catch{}}
+$$(".choice").forEach(c=>c.onclick=()=>{$$(".choice").forEach(x=>x.classList.remove("sel"));c.classList.add("sel");bellMin=+c.dataset.min;if(!bellInt){bellLeft=bellMin*60;$("#bellTimer").textContent=fmt(bellLeft)}});
+$("#bellTest").onclick=()=>{bellSound();toast("🔔 Respire. Olhe ao redor. Você está aqui.")};
+$("#bellStart").onclick=()=>{if(bellInt)return;bellLeft=bellMin*60;$("#bellTimer").textContent=fmt(bellLeft);$("#bellStart").hidden=true;$("#bellStop").hidden=false;toast(`🔔 Sino ligado: toque a cada ${bellMin} min, com a app aberta.`);
+ bellInt=setInterval(()=>{bellLeft--;if(bellLeft<=0){bellSound();addMoment("sino");toast("🔔 Presente: respire uma vez e olhe ao redor.");bellLeft=bellMin*60}$("#bellTimer").textContent=fmt(bellLeft)},1000)};
+$("#bellStop").onclick=()=>{clearInterval(bellInt);bellInt=null;bellLeft=bellMin*60;$("#bellTimer").textContent=fmt(bellLeft);$("#bellStart").hidden=false;$("#bellStop").hidden=true;toast("Sino desligado.")};
+// install
+let deferred=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e});
+async function install(){if(deferred){deferred.prompt();await deferred.userChoice;deferred=null}else toast("No menu do navegador, toque em “Adicionar ao ecrã inicial” 📲")}
+$("#installBtn").onclick=install;$("#installBtn2").onclick=install;
+renderGrat();renderStats();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
